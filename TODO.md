@@ -1,0 +1,3 @@
+- Fix the method signature syntax error (add proper return type and method name)
+- Implement the logic to generate all subsets of the array using an iterative approach
+- Ensure the method returns the list of subsets
